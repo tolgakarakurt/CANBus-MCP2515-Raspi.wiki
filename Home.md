@@ -1,7 +1,7 @@
 Welcome to the CANBus-MCP2515-Raspi wiki!
 
 # MCP2515 CANBus module installation on RaspberryPi  
-##Goal 
+##Goal   
 It is aimed to build CANBus communication bus between two Raspberry Pi boards. This setup accomplished with the Microchip's stand-alone MCP2515 CAN controller. Therefore, a well-known CAN module is used instead of making a pcb with this chip.  
     
 ## Project Items 
