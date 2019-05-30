@@ -15,8 +15,9 @@ Environmental Setup
 Raspi1 --(SPIcomm)-- CanModule1 ==<CANbus H,L>== CanModule2 --(SPIComm)-- Raspi2  
 
 ## Learn More  
-RaspberryPi 3 Model B+ --> https://en.wikipedia.org/wiki/Raspberry_Pi  
-                           https://pinout.xyz/
+RaspberryPi 3 Model B+ --> https://en.wikipedia.org/wiki/Raspberry_Pi    
+                           https://pinout.xyz/  
+
 MCP2515 Can Controller --> https://www.microchip.com/wwwproducts/en/en010406  
                            http://ww1.microchip.com/downloads/en/DeviceDoc/MCP2515-Stand-Alone-CAN-Controller-with-SPI-20001801J.pdf  
                            https://www.nxp.com/docs/en/data-sheet/TJA1050.pdf  
